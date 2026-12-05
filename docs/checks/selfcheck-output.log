@@ -1,0 +1,20 @@
+﻿[PASS] AC1 sponsored with empty disclosure returns 422 :: status=422 code=sponsorship_validation_failed
+[PASS] AC1 sponsored without sponsor_type returns 422 :: status=422
+[PASS] AC1 disclosure outside the 10-80 window returns 422 :: status=422
+[PASS] AC1 valid sponsored episode is saved :: status=201 id=248bb6cc-9df3-4e4a-b782-0982abfb5e3b
+[PASS] AC2 endorsement wording returns warnings :: [{"code": "endorsement_wording_detected", "field": "summary", "keywords": ["推荐购买"], "message": "The episode summary contains endorsement wording; an employee must tick the confirmation item before submitting for review", "requires": "节目不为任何会员产品质量背书"}]
+[PASS] AC2 warning carries the confirmation item :: 节目不为任何会员产品质量背书
+[PASS] AC2 submit review without the tick returns 422 :: status=422 code=disclaimer_not_acknowledged
+[PASS] AC2 submit review with the tick succeeds :: status=200 episode_status=in_review
+[PASS] AC3 detail disclosure starts with the cooperation prefix :: 【合作内容】本期节目由示例科技有限公司（虚构）合作支持
+[PASS] AC3 RSS item description starts with the same prefix :: rss item description matched
+[PASS] AC3 platform export starts with the same prefix :: 【合作内容】本期节目由示例科技有限公司（虚构）合作支持
+[PASS] AC3 the three channels return one identical string :: detail=【合作内容】本期节目由示例科技有限公司（虚构）合作支持
+[PASS] AC3 the channel module delegates to render_disclosure :: call sites in channels.py = 2
+[PASS] AC3 the channel module holds no copy of the prefix :: prefix literal absent from channels.py
+[PASS] AC3 exactly one render_disclosure definition exists :: definitions=['disclosure.py']
+[PASS] scope no money field is exported :: keys=['disclosure', 'episode_id', 'is_sponsored', 'sponsor_type', 'sponsor_type_label', 'summary', 'title']
+[PASS] config endorsement keywords are overridable :: [{"code": "endorsement_wording_detected", "field": "summary", "keywords": ["闭眼入"], "message": "The episode summary contains endorsement wording; an employee must tick the confirmation item before submitting for review", "requires": "节目不为任何会员产品质量背书"}]
+
+checks passed: 17/17
+EXIT=0

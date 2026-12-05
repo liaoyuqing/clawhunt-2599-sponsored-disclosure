@@ -1,0 +1,11 @@
+﻿target dialect: postgresql
+server: PostgreSQL 16.16
+[PASS] AC1 empty disclosure returns 422 :: status=422
+[PASS] AC1 valid episode is saved on postgresql :: status=201
+[PASS] AC2 endorsement wording returns warnings :: warnings=1
+[PASS] AC2 clean summary submits without the tick :: status=200
+[PASS] AC2 endorsement summary without tick returns 422 :: status=422
+[PASS] AC3 three channels share one string :: 【合作内容】本期节目由示例科技有限公司（虚构）合作支持
+[PASS] cleanup removed the test table :: remaining=0
+
+failures: 0
